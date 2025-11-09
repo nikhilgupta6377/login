@@ -1,0 +1,111 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+
+    background-color: #6a11cb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: rgba(253, 250, 250, 0.1);
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 600px;
+}
+
+h2 {
+    text-align: left;
+    margin-bottom: 20px;
+    color: white;
+    text-decoration: underline;
+    border-color: #ccc;
+    font-size: 50px;
+}
+
+.form-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+div{
+    color:white;
+}
+.form-group {
+    width: 48%;
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    font-size: 14px;
+}
+
+input:focus {
+    border-color: #6c63ff;
+}
+
+.gender-group {
+    margin: 15px 0;
+    color: #ccc;
+}
+
+.gender-options {
+    display: flex;
+    gap: 100px;
+    margin-top: 5px;
+}
+
+.gender-options label {
+    font-weight: normal;
+   
+}
+
+.btn {
+    margin-top: 10px;
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    color: white;
+    cursor: pointer;
+    background: linear-gradient(to right, #6a11cb, #2575fc);
+    transition: 0.3s;
+}
+
+.btn:hover {
+    opacity: 0.9;
+}
+
+.container {
+    background: url('download.jpeg');
+    background-size: cover;
+    background-position: center;
+}
+#login{
+    color: wheat;
+    margin-top: 20px;
+    text-align: center;
+}
+a{
+    color: #ccc;
+    font-size: 20px;
+}
